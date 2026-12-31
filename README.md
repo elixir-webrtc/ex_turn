@@ -15,7 +15,7 @@ Implements:
 ```elixir
 def deps do
   [
-    {:ex_turn, "~> 0.2.3"}
+    {:ex_turn, "~> 0.2.4"}
   ]
 end
 ```
